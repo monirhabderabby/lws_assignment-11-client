@@ -4,7 +4,7 @@
   "description": "1. Login page / Modal 2. Registration page / Modal 3. Inbox page - left sidebar e user list - right content e messages- 4. Ekta top navigation bar thakbe",
   "main": "tailwind.config.js",
   "scripts": {
-    "start": "npx tailwindcss -i ./tailwind.css -o ./dist/output.css --watch"
+    "start": "node init && npx tailwindcss -i ./tailwind.css -o ./dist/output.css --watch"
   },
   "author": "",
   "license": "ISC",
